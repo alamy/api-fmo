@@ -21,6 +21,70 @@
   <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
   [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
+# API FMO - NestJS CRUD Usuários e Posts
+
+![NestJS](https://img.shields.io/badge/NestJS-Framework-red)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-green)
+![Swagger](https://img.shields.io/badge/Swagger-API-blue)
+
+## Sobre o Projeto
+
+API desenvolvida com **NestJS** e **Node.js** para gestão de usuários e posts, focada em boas práticas, arquitetura modular e documentação automática. Ideal para demonstração de habilidades em backend moderno.
+
+- **CRUD de Usuários**: nome, telefone, senha, cargo
+- **CRUD de Posts**: usuário, comentário (texto longo), data, flag de ativo/desativo (exclusão lógica)
+- **Persistência**: arquivos JSON (simples, fácil de testar)
+- **Documentação interativa**: Swagger disponível em `/swagger`
+- **CORS habilitado**: integração pronta para frontend React
+- **Arquitetura modular**: separação clara de controllers, services, DTOs e módulos
+
+## Como rodar
+
+```bash
+# Instale as dependências
+npm install
+
+# Inicie o servidor
+npm run start:dev
+```
+
+Acesse a documentação da API:
+- [http://localhost:1411/swagger](http://localhost:1411/swagger)
+
+## Exemplos de uso
+
+### Usuários
+- **POST /users**
+```json
+{
+  "name": "João Silva",
+  "phone": "11999999999",
+  "password": "senha123",
+  "cargo": "Desenvolvedor"
+}
+```
+
+### Posts
+- **POST /posts**
+```json
+{
+  "usuario": "João Silva",
+  "comentario": "Este é um comentário longo...",
+  "data": "2025-10-25T08:00:00Z",
+  "ativo": true
+}
+```
+
+## Diferenciais
+- Projeto pronto para evoluir para banco de dados real
+- Fácil integração com frontend moderno
+- Código limpo, organizado e documentado
+- Uso de DTOs, tratamento de erros e boas práticas do NestJS
+
+---
+
+> Desenvolvido para mostrar domínio em Node.js, NestJS e arquitetura de APIs REST modernas.
+
 ## Description
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
